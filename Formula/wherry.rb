@@ -5,21 +5,21 @@
 class Wherry < Formula
   desc "Delegate coding agent tasks to receivers on other compute over Kafka"
   homepage "https://benemon.github.io/wherry/"
-  version "0.1.4"
+  version "0.1.5"
   license "MPL-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.4/wherry_v0.1.4_darwin_amd64.tar.gz"
-      sha256 "1fd94fd6498247fc7ae4583762020fb9b7af2ae009984ca41255b5776e448783"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.5/wherry_v0.1.5_darwin_amd64.tar.gz"
+      sha256 "d5b6534852ef3a2224f0727f15e6fe078345bcd90bf2c726b92daaaaef7ea131"
 
       define_method(:install) do
         bin.install "wherry"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.4/wherry_v0.1.4_darwin_arm64.tar.gz"
-      sha256 "4546f3dc321f0488450d7363d5b5b94849be69bccdd2daa752d2123f8d091d6c"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.5/wherry_v0.1.5_darwin_arm64.tar.gz"
+      sha256 "4547d905184f9e3343594c59296c256acc7a64c0ae0ff9c54de8945f6c6a1887"
 
       define_method(:install) do
         bin.install "wherry"
@@ -29,15 +29,15 @@ class Wherry < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.4/wherry_v0.1.4_linux_amd64.tar.gz"
-      sha256 "a1be614eba64505951f3ac2d32dbf38fb510232306340ed436d82723937ed7a5"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.5/wherry_v0.1.5_linux_amd64.tar.gz"
+      sha256 "36232353fcf996fe06a248026374089d8a2b92d51672d225e2995e6c6fb86abf"
       define_method(:install) do
         bin.install "wherry"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.4/wherry_v0.1.4_linux_arm64.tar.gz"
-      sha256 "2a2c6d506ec78c5a281f86b99360bc8c0728d6a209ad787f94ee6c0420506e02"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.5/wherry_v0.1.5_linux_arm64.tar.gz"
+      sha256 "4a3e129b1196cb33c3c5b6af0ecbe066e0e0283f04fb24bb978276f53ae481c1"
       define_method(:install) do
         bin.install "wherry"
       end
