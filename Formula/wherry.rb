@@ -5,13 +5,13 @@
 class Wherry < Formula
   desc "Delegate coding agent tasks to receivers on other compute over Kafka"
   homepage "https://benemon.github.io/wherry/"
-  version "0.1.10"
+  version "0.1.11"
   license "MPL-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.10/wherry_v0.1.10_darwin_amd64.tar.gz"
-      sha256 "1383b5133d60953bc034b4c3fd4f4727be2e1019a1d5dd5ea41932506170db43"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.11/wherry_v0.1.11_darwin_amd64.tar.gz"
+      sha256 "8778b14e34016b1130406e8d993c6246343f64665c5bbb012fb33b1fbc66779d"
 
       define_method(:install) do
         bin.install "wherry"
@@ -19,8 +19,8 @@ class Wherry < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.10/wherry_v0.1.10_darwin_arm64.tar.gz"
-      sha256 "c9c9b2656f3a1deff07653c9d71a176932f7fc81f7e20df29d0e5cd2a6b12b7f"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.11/wherry_v0.1.11_darwin_arm64.tar.gz"
+      sha256 "fe37983b0ea59e7b5328a5620315c94f2423836f2d93fcf1ed787c6338b41bf0"
 
       define_method(:install) do
         bin.install "wherry"
@@ -31,16 +31,16 @@ class Wherry < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.10/wherry_v0.1.10_linux_amd64.tar.gz"
-      sha256 "e1daa93e3de21d98fee60d70d85f4a5ede6517e152d5b66c5a154d46c3f643a0"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.11/wherry_v0.1.11_linux_amd64.tar.gz"
+      sha256 "c98d4d16bcac6f481102cbe4112766fccc109da94a91af7a7a7ace3b918e830f"
       define_method(:install) do
         bin.install "wherry"
         prefix.install "THIRD_PARTY_NOTICES"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/benemon/wherry/releases/download/v0.1.10/wherry_v0.1.10_linux_arm64.tar.gz"
-      sha256 "97367476c335b5e44cf9f96764c7096e15c0830e8c0da2581f60c58971fe08d4"
+      url "https://github.com/benemon/wherry/releases/download/v0.1.11/wherry_v0.1.11_linux_arm64.tar.gz"
+      sha256 "412642322d9e69a0019f0459628faa3fdba5ac972dca1590bf896d802a68efec"
       define_method(:install) do
         bin.install "wherry"
         prefix.install "THIRD_PARTY_NOTICES"
